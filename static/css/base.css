@@ -1,0 +1,26 @@
+.navbar-custom {
+  background: linear-gradient(90deg, #00c6ff, #0072ff, #6a11cb, #2575fc);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-custom .nav-link {
+  color: #f8f9fa !important;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease-in-out;
+}
+
+.navbar-custom .nav-link:hover {
+  color: #ffeb3b !important; /* neon yellow */
+  text-shadow: 0 0 5px #ffeb3b, 0 0 10px #ffeb3b;
+  transform: scale(1.1);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: #fff !important;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 0 5px #00c6ff, 0 0 10px #6a11cb;
+}

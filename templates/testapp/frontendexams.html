@@ -1,0 +1,161 @@
+{% extends "testapp/base.html" %}
+{% load static %}
+
+{% block body_block %}
+<!-- Link to CSS -->
+<link rel="stylesheet" href="{% static 'css/fronted.css' %}">
+
+<div class="jumbotron">
+  <div class="container">
+    <h1 class="display-4">🎨 Welcome to Frontend Exams</h1>
+    <p class="lead">Test your HTML, CSS, and JavaScript knowledge with sample questions below.</p>
+  </div>
+</div>
+
+<div class="container mt-5">
+  <h2 class="mb-4 text-info">📘 Sample Frontend Questions</h2>
+  <div class="row">
+    
+    <!-- Question 1 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>1. HTML Question</h5>
+        <p>What does HTML stand for?</p>
+        <ul>
+          <li>a) Hyper Trainer Marking Language</li>
+          <li>b) Hyper Text Markup Language</li>
+          <li>c) Hyper Text Marketing Language</li>
+          <li>d) Hyperlinking Text Markup Language</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>2. CSS Question</h5>
+        <p>Which property is used to change the background color of an element?</p>
+        <ul>
+          <li>a) color</li>
+          <li>b) bgcolor</li>
+          <li>c) background-color</li>
+          <li>d) back-color</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>3. JavaScript Question</h5>
+        <p>Which of the following is a JavaScript data type?</p>
+        <ul>
+          <li>a) Number</li>
+          <li>b) String</li>
+          <li>c) Boolean</li>
+          <li>d) All of the above</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>4. HTML Question</h5>
+        <p>Which tag is used to create a hyperlink in HTML?</p>
+        <ul>
+          <li>a) &lt;a&gt;</li>
+          <li>b) &lt;link&gt;</li>
+          <li>c) &lt;href&gt;</li>
+          <li>d) &lt;hyperlink&gt;</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Question 5 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>5. CSS Question</h5>
+        <p>Which CSS property is used to make text bold?</p>
+        <ul>
+          <li>a) font-style</li>
+          <li>b) font-weight</li>
+          <li>c) text-transform</li>
+          <li>d) font-variant</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Question 6 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>6. JavaScript Question</h5>
+        <p>Which symbol is used for comments in JavaScript?</p>
+        <ul>
+          <li>a) <!-- comment --></li>
+          <li>b) // comment</li>
+          <li>c) # comment</li>
+          <li>d) /* comment */</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Question 7 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>7. HTML Question</h5>
+        <p>Which attribute is used to provide an alternative text for an image?</p>
+        <ul>
+          <li>a) src</li>
+          <li>b) alt</li>
+          <li>c) title</li>
+          <li>d) href</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Question 8 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>8. CSS Question</h5>
+        <p>Which CSS property is used to change the font of an element?</p>
+        <ul>
+          <li>a) font-style</li>
+          <li>b) font-weight</li>
+          <li>c) font-family</li>
+          <li>d) text-style</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Question 9 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>9. JavaScript Question</h5>
+        <p>Which method is used to get an element by its ID?</p>
+        <ul>
+          <li>a) getElementByName()</li>
+          <li>b) getElementById()</li>
+          <li>c) querySelector()</li>
+          <li>d) getElements()</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Question 10 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>10. HTML Question</h5>
+        <p>Which HTML element is used for the largest heading?</p>
+        <ul>
+          <li>a) &lt;h1&gt;</li>
+          <li>b) &lt;h6&gt;</li>
+          <li>c) &lt;heading&gt;</li>
+          <li>d) &lt;head&gt;</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+{% endblock %}

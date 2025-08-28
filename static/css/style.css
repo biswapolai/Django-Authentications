@@ -1,0 +1,27 @@
+body {
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.rules-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  margin-top: 50px;
+  transition: 0.3s;
+}
+.rules-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+.rules-card h1 {
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.rules-card ul li {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}

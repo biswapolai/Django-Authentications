@@ -1,0 +1,128 @@
+{% extends "testapp/base.html" %}
+{% load static %}
+{% block body_block %}
+<link rel="stylesheet" href="{% static 'css/python.css' %}">
+
+<div class="container mt-5">
+  <h2 class="mb-4 text-primary">📘 Sample Python Questions</h2>
+  <div class="row">
+
+    <!-- Q1 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>Q1. Which of the following is a mutable data type in Python?</h5>
+        <ul>
+          <li>A) Tuple</li>
+          <li>B) List</li>
+          <li>C) String</li>
+          <li>D) frozenset</li>
+        </ul>
+        <p><b>Answer:</b> B) List</p>
+      </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>Q2. What is the output of: print(2 ** 3)?</h5>
+        <ul>
+          <li>A) 6</li>
+          <li>B) 8</li>
+          <li>C) 9</li>
+          <li>D) 5</li>
+        </ul>
+        <p><b>Answer:</b> B) 8</p>
+      </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>Q3. Which keyword is used to create a function in Python?</h5>
+        <ul>
+          <li>A) func</li>
+          <li>B) define</li>
+          <li>C) def</li>
+          <li>D) function</li>
+        </ul>
+        <p><b>Answer:</b> C) def</p>
+      </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>Q4. What does the len() function do?</h5>
+        <ul>
+          <li>A) Returns the number of elements</li>
+          <li>B) Deletes an element</li>
+          <li>C) Converts to string</li>
+          <li>D) Creates a list</li>
+        </ul>
+        <p><b>Answer:</b> A) Returns the number of elements</p>
+      </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>Q5. What is the output of: print(bool(""))?</h5>
+        <ul>
+          <li>A) True</li>
+          <li>B) False</li>
+          <li>C) None</li>
+          <li>D) Error</li>
+        </ul>
+        <p><b>Answer:</b> B) False</p>
+      </div>
+    </div>
+
+    <!-- Q6 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>Q6. Which of the following is used to handle exceptions in Python?</h5>
+        <ul>
+          <li>A) try-except</li>
+          <li>B) catch</li>
+          <li>C) handle</li>
+          <li>D) except-only</li>
+        </ul>
+        <p><b>Answer:</b> A) try-except</p>
+      </div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>Q7. What is the output of: print(type([]))?</h5>
+        <ul>
+          <li>A) <class 'list'></li>
+          <li>B) <class 'tuple'></li>
+          <li>C) <class 'dict'></li>
+          <li>D) <class 'set'></li>
+        </ul>
+        <p><b>Answer:</b> A) &lt;class 'list'&gt;</p>
+      </div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3">
+        <h5>Q8. Which symbol is used for single-line comments in Python?</h5>
+        <ul>
+          <li>A) //</li>
+          <li>B) #</li>
+          <li>C) <!-- --> </li>
+          <li>D) /* */</li>
+        </ul>
+        <p><b>Answer:</b> B) #</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Questions cards here -->
+
+{% endblock %}

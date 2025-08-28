@@ -1,0 +1,17 @@
+{% extends "testapp/base.html" %}
+{% load static %}
+{% block body_block %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+<div class="container">
+  <div class="rules-card">
+    <h1 class="text-center">✨ Welcome To My Application ✨</h1>
+    <h1 class="text-primary">📘 Rules For This Exam:</h1>
+    <ul class="list-group list-group-flush">
+      <li class="list-group-item">✅ Every student must login before starting the exam.</li>
+      <li class="list-group-item">⏰ Each exam has a fixed time limit. Auto-submit after time ends.</li>
+      <li class="list-group-item">❌ No negative marking unless mentioned.</li>
+    </ul>
+  </div>
+</div>
+{% endblock %}
