@@ -19,7 +19,8 @@ from django.urls import path,include
 from testapp import views
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', views.home_view, name='home'),
+    path('', views.start_view, name='start'),
+    path('home/', views.home_view, name='home'),
     path('javaexams/', views.java_exams_view, name='javaexams'),
     path('pythonexams/', views.python_exams_view, name='pythonexams'),
     path('frontendexams/', views.frontend_exams_view, name='frontendexams'),

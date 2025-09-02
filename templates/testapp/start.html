@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome - MAHESHEXAMS</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Poppins', sans-serif;
+      overflow: hidden;
+      /* NEW gradient colors: deep purple to pink */
+      background: linear-gradient(270deg, #6a11cb, #2575fc, #ff6a88, #ffb88c);
+      background-size: 800% 800%;
+      animation: gradientShift 15s ease infinite;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .floating-shape {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.6;
+      animation: float 10s infinite ease-in-out;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-150px) rotate(180deg); }
+      100% { transform: translateY(0) rotate(360deg); }
+    }
+
+    .welcome-container {
+      position: relative;
+      z-index: 10;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .welcome-card {
+      background: rgba(0,0,0,0.25);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 20px;
+      padding: 50px 40px;
+      backdrop-filter: blur(10px);
+      color: #fff;
+      text-shadow: 0 0 10px rgba(0,0,0,0.3);
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: scale(0.95); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: #ffb88c;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff6a88, 0 0 20px #ffb88c; }
+      to { text-shadow: 0 0 20px #ff6a88, 0 0 40px #ffb88c; }
+    }
+
+    .typing-text {
+      font-size: 1.2rem;
+      height: 30px;
+      margin-bottom: 30px;
+      color: #fff;
+      border-right: 2px solid #fff;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .btn-glow {
+      color: #ffb88c;
+      background: transparent;
+      border: 2px solid #ffb88c;
+      padding: 12px 35px;
+      font-size: 1.2rem;
+      border-radius: 50px;
+      transition: 0.3s;
+      box-shadow: 0 0 20px rgba(255,186,140,0.5);
+    }
+
+    .btn-glow:hover {
+      background: #ffb88c;
+      color: #000;
+      transform: scale(1.1);
+      box-shadow: 0 0 40px #ff6a88, 0 0 60px #ffb88c;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating shapes -->
+  <div id="shapes"></div>
+
+  <div class="welcome-container">
+    <div class="welcome-card">
+      <h1>🌟 BISWAEXAMS 🌟</h1>
+      <div class="typing-text" id="typing"></div>
+      <button class="btn btn-glow" onclick="goHome()">Enter Portal</button>
+    </div>
+  </div>
+
+  <script>
+    // Typing effect
+    const text = "Prepare and master Java, Python, and Frontend development 🚀";
+    let index = 0;
+    const typingElement = document.getElementById('typing');
+
+    function type() {
+      if(index < text.length){
+        typingElement.textContent += text.charAt(index);
+        index++;
+        setTimeout(type, 50);
+      }
+    }
+    type();
+
+    // Floating shapes
+    const shapesContainer = document.getElementById('shapes');
+    for(let i=0;i<30;i++){
+      const div = document.createElement('div');
+      div.classList.add('floating-shape');
+      div.style.width = div.style.height = Math.random()*30 + 10 + 'px';
+      div.style.background = `rgba(255,255,255,${Math.random()*0.5 + 0.2})`;
+      div.style.top = Math.random()*100 + '%';
+      div.style.left = Math.random()*100 + '%';
+      div.style.animationDuration = (5 + Math.random()*10) + 's';
+      shapesContainer.appendChild(div);
+    }
+
+    function goHome() {
+      window.location.href = "/home";
+    }
+
+    // Auto redirect after 6 seconds
+    setTimeout(function(){
+      window.location.href = "/home";
+    }, 6000);
+  </script>
+</body>
+</html>
+
+

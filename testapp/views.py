@@ -3,6 +3,10 @@ from django.contrib.auth.decorators import login_required
 
 from testapp.forms import SignUpForm
 # Create your views here.
+
+def start_view(request):
+    return render(request, 'testapp/start.html')
+
 def home_view(request):
     return render(request, 'testapp/home.html')
 @login_required
